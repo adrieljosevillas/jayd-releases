@@ -1,0 +1,11 @@
+name: Suggest an idea
+description: Something you'd like JayD to do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like JayD to do?
+      description: Tell us what you're trying to get done. This page is public, so leave out private information.
+    validations:
+      required: true
