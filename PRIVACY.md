@@ -14,7 +14,7 @@ Files you attach to an account or page are copied into the encrypted vault on th
 
 Activity Log keeps up to 30 days of activity in the encrypted vault on this PC. It records actions such as editing an item, opening an account, copying a credential, or saving a copy of an attachment. The activity record contains the action, time, and item reference. It does not store the copied credential or the attachment's name or contents, or travel through sync or Snapshots.
 
-You can view and delete vault items in JayD. Encrypted Snapshots and Rescue Kits are saved to locations you choose and can be removed through Windows. Keep your Rescue Kit separate from your Snapshots.
+You can view and delete vault items in JayD. Your Recovery Key and encrypted Snapshots are files saved to locations you choose, and you can remove them through Windows. Keep your Recovery Key separate from your Snapshots.
 
 ## Optional sync
 
@@ -25,7 +25,7 @@ Sync is off until you turn it on. It sends encrypted vault item contents and met
 Google Drive sync needs JayD 1.1.0 or newer. You sign in with Google in your browser, so JayD never sees your Google password. JayD asks for one permission: to use a hidden folder of its own in your Google Drive. It can't see, change, or delete your other files.
 
 - **What JayD gets from Google:** your Google account's email address, which it shows in Sync, and a sign-in token. Both are saved only on your PC.
-- **What JayD stores in Google Drive:** your encrypted items and an encrypted copy of your vault key that only your Rescue Kit opens. Google can't read them.
+- **What JayD stores in Google Drive:** your encrypted items and an encrypted copy of your vault key that only your Recovery Key opens. Google can't read them.
 - **What it's used for:** only to keep your PCs in sync. JayD doesn't sell this information, share it, use it for ads, or use it to train AI. No person at JayD can read it.
 - **Deleting it:** signing out in JayD leaves the encrypted copy in Google Drive. To delete it, open Google Drive on the web, then **Settings → Manage apps → JayD → Options → Delete hidden app data**. To remove JayD's access as well, disconnect it there.
 
@@ -47,4 +47,4 @@ When this policy changes, the new version comes with a JayD update and shows a n
 
 ## Contact
 
-For questions about JayD or this policy, contact the publisher through [JayD support on GitHub](https://github.com/adrieljosevillas/jayd-releases/issues). Issues are public. Keep passwords, PINs, Rescue Keys, Snapshots, and other private information out of issues.
+For questions about JayD or this policy, contact the publisher through [JayD support on GitHub](https://github.com/adrieljosevillas/jayd-releases/issues). Issues are public. Keep passwords, PINs, Recovery Keys, Snapshots, and other private information out of issues.

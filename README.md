@@ -86,7 +86,7 @@ You can also sort items into Spaces, pin the ones you use most, restore things f
 
 1. **[Download JayD for Windows](https://github.com/adrieljosevillas/jayd-releases/releases/latest/download/JayD-Setup.exe)** (about 160 MB) and open the file.
 2. If Windows says it protected your PC, choose **More info**, then **Run anyway**. The installer isn't code-signed yet, so Windows doesn't recognize it. The Microsoft Store version is signed by Microsoft.
-3. Choose a 6-digit PIN and save your Rescue Kit somewhere safe, away from your PC.
+3. Choose a 6-digit PIN and save your Recovery Key somewhere safe, away from your PC. Versions before 1.1.1 called it the Rescue Kit.
 
 JayD keeps itself up to date. You can turn that off in Preferences.
 
@@ -97,12 +97,12 @@ JayD keeps itself up to date. You can turn that off in Preferences.
 
 - **Encrypted on your PC.** Your vault is an encrypted database (SQLCipher), and your PIN is strengthened with Argon2id and a key that Windows protects for your user account.
 - **Yours only.** There are no ads or analytics, and the publisher never receives your vault.
-- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Rescue Kit.
-- **Backups you control.** Save an encrypted Snapshot anywhere you like and restore it with your Rescue Kit.
+- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Recovery Key.
+- **Backups you control.** Save an encrypted Snapshot anywhere you like and restore it with your Recovery Key.
 - **Sync is optional.** To use JayD on more than one PC, sign in with Google in Sync. JayD can only use its own hidden folder in your Google Drive, and items are encrypted before they leave your PC. You can use your own Supabase project instead. Attachments don't sync.
 
 > [!IMPORTANT]
-> Nobody else holds a key to your vault. If you lose your PIN, your Rescue Kit and every other way in, it can't be recovered.
+> Nobody else holds a key to your vault. If you lose your PIN, your Recovery Key and every other way in, it can't be recovered.
 
 Read the [Privacy Policy](https://adrieljosevillas.github.io/privacy/) and the [Terms and Conditions](https://adrieljosevillas.github.io/terms/).
 
@@ -128,7 +128,7 @@ No. This repository holds the installers, the policies and this page. The "Sourc
 <summary><strong>I forgot my PIN. What now?</strong></summary>
 <br>
 
-Choose **Forgot PIN?** on the lock screen and enter the key from your Rescue Kit. If you sync with your own Supabase project, you can ask for an emailed code instead. Then choose a new PIN.
+Choose **Forgot PIN?** on the lock screen and enter your Recovery Key. If you sync with your own Supabase project, you can ask for an emailed code instead. Then choose a new PIN.
 
 </details>
 
@@ -136,9 +136,9 @@ Choose **Forgot PIN?** on the lock screen and enter the key from your Rescue Kit
 <summary><strong>How do I move to a new PC?</strong></summary>
 <br>
 
-If you sync with Google, install JayD on the new PC, choose **I already use JayD on another PC**, and sign in with the same Google account. Then enter the key from your Rescue Kit. Attachments don't sync, so use a Snapshot if you need them.
+If you sync with Google, install JayD on the new PC, choose **I already use JayD on another PC**, and sign in with the same Google account. Then enter your Recovery Key. Attachments don't sync, so use a Snapshot if you need them.
 
-Without sync, make a Snapshot in Preferences and copy it to the new PC. Install JayD there, choose **Restore from a Snapshot file** on the first screen, and enter the key from your Rescue Kit.
+Without sync, make a Snapshot in Preferences and copy it to the new PC. Install JayD there, choose **Restore from a Snapshot file** on the first screen, and enter your Recovery Key.
 
 </details>
 
@@ -172,7 +172,7 @@ Get-FileHash .\JayD-Setup.exe
 
 ## Help and ideas
 
-Found a problem or want something added? [Open an issue](https://github.com/adrieljosevillas/jayd-releases/issues/new/choose). Issues are public, so never include passwords, PINs, Rescue Keys or Snapshots.
+Found a problem or want something added? [Open an issue](https://github.com/adrieljosevillas/jayd-releases/issues/new/choose). Issues are public, so never include passwords, PINs, Recovery Keys or Snapshots.
 
 <div align="center">
 <br>

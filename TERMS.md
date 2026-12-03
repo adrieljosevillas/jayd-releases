@@ -18,12 +18,12 @@ You agree not to:
 
 Everything you put in JayD is yours. We don't claim any rights to it, and we don't receive it. The [privacy policy](https://adrieljosevillas.github.io/privacy/) explains where your information is kept.
 
-## Your PIN, Rescue Kit, and backups
+## Your PIN, Recovery Key, and backups
 
 JayD encrypts your vault, and we don't hold a key to it. That means we can't open it for you.
 
-- Keep your PIN private, and keep your Rescue Kit somewhere safe, away from your PC.
-- If you lose your PIN, your Rescue Kit, and every other way into your vault, we can't recover what's inside.
+- Keep your PIN private, and keep your Recovery Key (called the Rescue Kit before version 1.1.1) somewhere safe, away from your PC.
+- If you lose your PIN, your Recovery Key, and every other way into your vault, we can't recover what's inside.
 - Make Snapshots regularly and store them outside your PC. Attachments are kept only on the PC where you added them and in your Snapshots. Sync doesn't copy them.
 - Anything you save out of JayD, such as a copy of an attachment or a converted file, is no longer protected by the vault.
 
@@ -61,4 +61,4 @@ You can stop at any time by uninstalling JayD. Uninstalling the GitHub version l
 
 ## Contact
 
-Ask questions through [JayD support on GitHub](https://github.com/adrieljosevillas/jayd-releases/issues). Issues are public, so never include passwords, PINs, Rescue Keys, Snapshots, or other private information.
+Ask questions through [JayD support on GitHub](https://github.com/adrieljosevillas/jayd-releases/issues). Issues are public, so never include passwords, PINs, Recovery Keys, Snapshots, or other private information.
