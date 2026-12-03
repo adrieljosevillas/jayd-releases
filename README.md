@@ -97,14 +97,14 @@ JayD keeps itself up to date. You can turn that off in Preferences.
 
 - **Encrypted on your PC.** Your vault is an encrypted database (SQLCipher), and your PIN is strengthened with Argon2id and a key that Windows protects for your user account.
 - **Yours only.** There are no ads or analytics, and the publisher never receives your vault.
-- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Rescue Kit, or an emailed code if you set up sync.
+- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Rescue Kit.
 - **Backups you control.** Save an encrypted Snapshot anywhere you like and restore it with your Rescue Kit.
-- **Sync is optional.** To use JayD on more than one PC, connect your own Supabase project. Items are encrypted before they leave your PC. Attachments don't sync.
+- **Sync is optional.** To use JayD on more than one PC, sign in with Google in Sync. JayD can only use its own hidden folder in your Google Drive, and items are encrypted before they leave your PC. You can use your own Supabase project instead. Attachments don't sync.
 
 > [!IMPORTANT]
 > Nobody else holds a key to your vault. If you lose your PIN, your Rescue Kit and every other way in, it can't be recovered.
 
-Read the [Privacy Policy](PRIVACY.md) and the [Terms and Conditions](TERMS.md).
+Read the [Privacy Policy](https://adrieljosevillas.github.io/privacy/) and the [Terms and Conditions](https://adrieljosevillas.github.io/terms/).
 
 ## Questions
 
@@ -112,7 +112,7 @@ Read the [Privacy Policy](PRIVACY.md) and the [Terms and Conditions](TERMS.md).
 <summary><strong>Is JayD really free?</strong></summary>
 <br>
 
-Yes. There's no paid version, and you don't need an account. If you set up sync, your Supabase project is yours and follows Supabase's own pricing.
+Yes. There's no paid version, and you don't need an account. If you turn on sync, it uses a little of your own Google Drive space, or your own Supabase project with Supabase's own pricing.
 
 </details>
 
@@ -128,7 +128,7 @@ No. This repository holds the installers, the policies and this page. The "Sourc
 <summary><strong>I forgot my PIN. What now?</strong></summary>
 <br>
 
-Choose **Forgot PIN?** on the lock screen and enter the key from your Rescue Kit, or ask for an emailed code if you set up sync. Then choose a new PIN.
+Choose **Forgot PIN?** on the lock screen and enter the key from your Rescue Kit. If you sync with your own Supabase project, you can ask for an emailed code instead. Then choose a new PIN.
 
 </details>
 
@@ -136,7 +136,9 @@ Choose **Forgot PIN?** on the lock screen and enter the key from your Rescue Kit
 <summary><strong>How do I move to a new PC?</strong></summary>
 <br>
 
-Make a Snapshot in Preferences and copy it to the new PC. Install JayD there, choose **Restore from a Snapshot file** on the first screen, and enter the key from your Rescue Kit.
+If you sync with Google, install JayD on the new PC, choose **I already use JayD on another PC**, and sign in with the same Google account. Then enter the key from your Rescue Kit. Attachments don't sync, so use a Snapshot if you need them.
+
+Without sync, make a Snapshot in Preferences and copy it to the new PC. Install JayD there, choose **Restore from a Snapshot file** on the first screen, and enter the key from your Rescue Kit.
 
 </details>
 

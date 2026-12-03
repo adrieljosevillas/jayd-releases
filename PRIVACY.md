@@ -8,7 +8,7 @@ This policy explains what JayD does with your information. In short, it stays on
 
 JayD keeps your saved accounts, pages, plans, events, and money entries in an encrypted vault on your Windows device. Your PIN unlocks the vault on that device. JayD also saves preferences and wallpaper on that PC. File conversion runs on your device and writes outputs to the location you choose.
 
-The email addresses and passwords you save in Accounts are stored in your encrypted vault. JayD’s developer doesn’t collect those credentials. If you enable sync, JayD sends encrypted vault entries to the Supabase project you choose.
+The email addresses and passwords you save in Accounts are stored in your encrypted vault. JayD’s developer doesn’t collect those credentials. If you enable sync, JayD sends encrypted vault entries to your own Google Drive, or to a Supabase project you choose.
 
 Files you attach to an account or page are copied into the encrypted vault on that PC, up to 25 MB each. They are included in your encrypted Snapshots. They are never sent through sync. The original file stays where it was, and a copy you save from JayD isn't encrypted. Attachments are deleted when you remove them or when their account or page is permanently deleted, including when that deletion comes from another synced PC. Snapshots you made earlier still contain them.
 
@@ -18,9 +18,22 @@ You can view and delete vault items in JayD. Encrypted Snapshots and Rescue Kits
 
 ## Optional sync
 
-When you set up sync, JayD sends the email address you enter in sync setup to the Supabase project you configure so Supabase can send a sign-in code. Sync sends encrypted vault item contents and metadata such as record identifiers and update times. Windows encryption protects the sign-in session saved on your PC.
+Sync is off until you turn it on. It sends encrypted vault item contents and metadata such as record identifiers and update times. It goes straight from your PC to the service you choose, and JayD's publisher doesn't receive it. Windows encryption protects the sign-in saved on your PC. You can sign out in JayD to stop syncing on that PC.
 
-You can sign out to stop syncing on this PC. The administrator of your configured Supabase project controls access to and retention of records there. Contact that administrator to request access to or deletion of data stored in the project.
+### Google Drive
+
+Google Drive sync needs JayD 1.1.0 or newer. You sign in with Google in your browser, so JayD never sees your Google password. JayD asks for one permission: to use a hidden folder of its own in your Google Drive. It can't see, change, or delete your other files.
+
+- **What JayD gets from Google:** your Google account's email address, which it shows in Sync, and a sign-in token. Both are saved only on your PC.
+- **What JayD stores in Google Drive:** your encrypted items and an encrypted copy of your vault key that only your Rescue Kit opens. Google can't read them.
+- **What it's used for:** only to keep your PCs in sync. JayD doesn't sell this information, share it, use it for ads, or use it to train AI. No person at JayD can read it.
+- **Deleting it:** signing out in JayD leaves the encrypted copy in Google Drive. To delete it, open Google Drive on the web, then **Settings → Manage apps → JayD → Options → Delete hidden app data**. To remove JayD's access as well, disconnect it there.
+
+JayD's use of information received from Google APIs follows the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Google handles your account under its own privacy policy.
+
+### Your own Supabase project
+
+JayD sends the email address you enter in sync setup to the Supabase project you configure so Supabase can send a sign-in code. The administrator of that project controls access to and retention of records there. Contact that administrator to request access to or deletion of data stored in the project.
 
 ## Updates
 

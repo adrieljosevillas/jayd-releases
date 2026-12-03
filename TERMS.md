@@ -16,7 +16,7 @@ You agree not to:
 
 ## What you keep
 
-Everything you put in JayD is yours. We don't claim any rights to it, and we don't receive it. The [privacy policy](https://github.com/adrieljosevillas/jayd-releases/blob/main/PRIVACY.md) explains where your information is kept.
+Everything you put in JayD is yours. We don't claim any rights to it, and we don't receive it. The [privacy policy](https://adrieljosevillas.github.io/privacy/) explains where your information is kept.
 
 ## Your PIN, Rescue Kit, and backups
 
@@ -37,7 +37,7 @@ Event reminders show only while JayD is running, and Windows settings can hide t
 
 ## Other services
 
-Some features use services we don't run, such as your own Supabase project, Microsoft Office, GitHub, and the Microsoft Store. Their own terms apply to them, and you're responsible for any account or cost you take on there.
+Some features use services we don't run, such as Google Drive, your own Supabase project, Microsoft Office, GitHub, and the Microsoft Store. Their own terms apply to them, and you're responsible for any account or cost you take on there.
 
 ## Updates and changes
 
