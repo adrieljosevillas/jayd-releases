@@ -25,7 +25,8 @@ Sync is off until you turn it on. It sends encrypted vault item contents and met
 Google Drive sync needs JayD 1.1.0 or newer. You sign in with Google in your browser, so JayD never sees your Google password. JayD asks for one permission: to use a hidden folder of its own in your Google Drive. It can't see, change, or delete your other files.
 
 - **What JayD gets from Google:** your Google account's email address, which it shows in Sync, and a sign-in token. Both are saved only on your PC.
-- **What JayD stores in Google Drive:** your encrypted items and an encrypted copy of your vault key that only your Recovery Key opens. Google can't read them.
+- **What JayD stores in Google Drive:** your encrypted items and an encrypted copy of your vault key that only your Recovery Key opens. Unless you turn on the PIN described next, Google can't read them.
+- **If you let your PIN open JayD on a new PC:** this needs JayD 1.2.0 or newer and is off until you enter your PIN in Sync. JayD then stores one more encrypted copy of your vault key, which your PIN opens. JayD never sends the PIN itself. But a PIN has only 6 digits, so anyone who can copy that file from your Google account, including Google, could try every PIN until one works and then read your items. Turn on 2-Step Verification for your Google account, or leave this off and use your Recovery Key. You can turn it off in Sync, which deletes the file.
 - **What it's used for:** only to keep your PCs in sync. JayD doesn't sell this information, share it, use it for ads, or use it to train AI. No person at JayD can read it.
 - **Deleting it:** signing out in JayD leaves the encrypted copy in Google Drive. To delete it, open Google Drive on the web, then **Settings → Manage apps → JayD → Options → Delete hidden app data**. To remove JayD's access as well, disconnect it there.
 

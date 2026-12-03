@@ -136,7 +136,7 @@ Choose **Forgot PIN?** on the lock screen and enter your Recovery Key. If you sy
 <summary><strong>How do I move to a new PC?</strong></summary>
 <br>
 
-If you sync with Google, install JayD on the new PC, choose **I already use JayD on another PC**, and sign in with the same Google account. Then enter your Recovery Key. Attachments don't sync, so use a Snapshot if you need them.
+If you sync with Google, install JayD on the new PC, choose **I already use JayD on another PC**, and sign in with the same Google account. Then enter your Recovery Key, or your PIN if you turned that on in Sync (version 1.2.0 or newer). Attachments don't sync, so use a Snapshot if you need them.
 
 Without sync, make a Snapshot in Preferences and copy it to the new PC. Install JayD there, choose **Restore from a Snapshot file** on the first screen, and enter your Recovery Key.
 
