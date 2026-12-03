@@ -97,7 +97,7 @@ JayD keeps itself up to date. You can turn that off in Preferences.
 
 - **Encrypted on your PC.** Your vault is an encrypted database (SQLCipher), and your PIN is strengthened with Argon2id and a key that Windows protects for your user account.
 - **Yours only.** There are no ads or analytics, and the publisher never receives your vault.
-- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Recovery Key.
+- **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Recovery Key, or Google if you turned that on.
 - **Backups you control.** Save an encrypted Snapshot anywhere you like and restore it with your Recovery Key.
 - **Sync is optional.** To use JayD on more than one PC, sign in with Google in Sync. JayD can only use its own hidden folder in your Google Drive, and items are encrypted before they leave your PC. Attachments don't sync.
 
@@ -129,6 +129,8 @@ No. This repository holds the installers, the policies and this page. The "Sourc
 <br>
 
 Choose **Forgot PIN?** on the lock screen and enter your Recovery Key. Then choose a new PIN.
+
+From version 1.4.0, you can also let Google do this. Turn on **Reset your PIN with Google** in Sync before you need it. Then **Forgot PIN?** lets you sign in with Google and choose a new PIN on that PC. Leave it off if other people use your Windows account, because they could do the same while your browser is signed in to Google.
 
 </details>
 
