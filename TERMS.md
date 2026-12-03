@@ -37,7 +37,7 @@ Event reminders show only while JayD is running, and Windows settings can hide t
 
 ## Other services
 
-Some features use services we don't run, such as Google Drive, your own Supabase project, Microsoft Office, GitHub, and the Microsoft Store. Their own terms apply to them, and you're responsible for any account or cost you take on there.
+Some features use services we don't run, such as Google Drive, Microsoft Office, GitHub, and the Microsoft Store. Their own terms apply to them, and you're responsible for any account or cost you take on there.
 
 ## Updates and changes
 

@@ -99,7 +99,7 @@ JayD keeps itself up to date. You can turn that off in Preferences.
 - **Yours only.** There are no ads or analytics, and the publisher never receives your vault.
 - **Locks itself.** JayD can lock when you step away, and when Windows locks or sleeps. After 10 wrong PINs in a row, the PIN stops working and you need your Recovery Key.
 - **Backups you control.** Save an encrypted Snapshot anywhere you like and restore it with your Recovery Key.
-- **Sync is optional.** To use JayD on more than one PC, sign in with Google in Sync. JayD can only use its own hidden folder in your Google Drive, and items are encrypted before they leave your PC. You can use your own Supabase project instead. Attachments don't sync.
+- **Sync is optional.** To use JayD on more than one PC, sign in with Google in Sync. JayD can only use its own hidden folder in your Google Drive, and items are encrypted before they leave your PC. Attachments don't sync.
 
 > [!IMPORTANT]
 > Nobody else holds a key to your vault. If you lose your PIN, your Recovery Key and every other way in, it can't be recovered.
@@ -112,7 +112,7 @@ Read the [Privacy Policy](https://adrieljosevillas.github.io/privacy/) and the [
 <summary><strong>Is JayD really free?</strong></summary>
 <br>
 
-Yes. There's no paid version, and you don't need an account. If you turn on sync, it uses a little of your own Google Drive space, or your own Supabase project with Supabase's own pricing.
+Yes. There's no paid version, and you don't need an account. If you turn on sync, it uses a little of your own Google Drive space.
 
 </details>
 
@@ -128,7 +128,7 @@ No. This repository holds the installers, the policies and this page. The "Sourc
 <summary><strong>I forgot my PIN. What now?</strong></summary>
 <br>
 
-Choose **Forgot PIN?** on the lock screen and enter your Recovery Key. If you sync with your own Supabase project, you can ask for an emailed code instead. Then choose a new PIN.
+Choose **Forgot PIN?** on the lock screen and enter your Recovery Key. Then choose a new PIN.
 
 </details>
 
