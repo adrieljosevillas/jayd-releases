@@ -7,8 +7,9 @@
 
 <h1>JayD</h1>
 
-<p><strong>Your passwords, notes, plans, calendar and money in one encrypted Windows app.</strong><br>
-Free, works offline, and needs no account.</p>
+<p><strong>Keep your passwords, notes, plans, calendar and spending in one encrypted Windows app.</strong><br>
+JayD is for people who want their private things together on their own PC, instead of spread over separate apps and websites.<br>
+It's free, works offline, and needs no account.</p>
 
 <p>
   <a href="https://github.com/adrieljosevillas/jayd-releases/releases/latest/download/JayD-Setup.exe"><img src="assets/download.png" height="54" alt="Download for Windows"></a>
